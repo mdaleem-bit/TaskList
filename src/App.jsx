@@ -32,7 +32,6 @@ function App() {
     setTasks((prevTasks) =>
 
       prevTasks.filter((task) => task.id !== id)
-        
     );
   };
 
