@@ -1,126 +1,55 @@
 
 .container {
-  max-width: 1200px;
-  width: calc(100% - 40px);
-  margin: 25px auto;
-  padding: 0;
-  box-sizing: border-box;
+  max-width: 800px;
+  margin: auto;
 }
 
-.top {
+.sectionBar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 18px;
+  gap: 12px;
+  margin-bottom: 14px;
 }
 
-.top h3 {
+.sectionBar h2 {
+  font-size: 14px;
   color: #64748b;
-  font-size: 17px;
   letter-spacing: 1px;
 }
 
-.addBtn {
-  background-color: #111827;
+.addButton {
+  background: #0f172a;
   color: white;
   border: none;
-  padding: 12px 20px;
-  border-radius: 9px;
-  font-size: 16px;
-  font-weight: bold;
+  border-radius: 6px;
+  padding: 9px 14px;
   cursor: pointer;
+  font-weight: 600;
 }
 
-.addBtn:hover {
-  background-color: #334155;
+.addButton:hover {
+  background: #1e293b;
 }
 
 .taskList {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 14px;
 }
 
-.empty {
-  background-color: white;
-  border: 1px dashed #d1d5db;
-  border-radius: 9px;
-  padding: 25px 15px;
+.emptyState {
   text-align: center;
-}
-
-.empty p {
-  color: #64748b;
-  font-size: 18px;
-  margin: 12px 0;
-}
-
-/* Add Task Form */
-
-.form {
+  padding: 28px;
   background: white;
-  border: 1px solid #ddd;
-  border-radius: 10px;
-  padding: 25px;
-  margin-bottom: 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.form h2 {
-  margin: 0 0 10px;
-}
-
-.form input,
-.form textarea,
-.form select {
-  width: 100%;
-  box-sizing: border-box;
-  padding: 12px;
-  border: 1px solid #cbd5e1;
+  border: 1px dashed #cbd5e1;
   border-radius: 6px;
-  font-size: 15px;
-  font-family: inherit;
-}
-
-.form textarea {
-  min-height: 90px;
-  resize: vertical;
-}
-
-.form label {
-  color: #475569;
-  font-weight: 600;
-}
-
-.saveBtn {
-  background: #16a34a;
-  color: white;
-  padding: 12px;
-  border: none;
-  border-radius: 6px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-/* Empty State */
-
-.empty {
-  background-color: white;
-  border: 1px dashed #d1d5db;
-  border-radius: 9px;
-  padding: 25px 15px;
-  text-align: center;
-  margin-top: 18px;
-}
-
-.empty p {
   color: #64748b;
-  font-size: 18px;
-  margin: 12px 0;
 }
 
-.empty strong {
-  color: #475569;
+@media (max-width: 560px) {
+  .sectionBar {
+    align-items: flex-start;
+  }
 }
+

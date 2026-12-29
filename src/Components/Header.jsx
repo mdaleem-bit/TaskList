@@ -1,14 +1,21 @@
+
 import styles from "./Header.module.css";
 
 function Header() {
   return (
     <header className={styles.header}>
-      <div className={styles.headerContent}>
+      <div className={styles.container}>
+
         <h1>Task List</h1>
-        <p>React JS Assignment UI Prototype</p>
+
+        <span>
+          React JS Assignment UI Prototype
+        </span>
+
       </div>
     </header>
   );
 }
 
 export default Header;
+
